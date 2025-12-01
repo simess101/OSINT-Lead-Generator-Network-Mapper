@@ -1,0 +1,9 @@
+neo4j==5.23.0
+python-dotenv==1.0.1
+tldextract==5.1.2
+idna==3.7
+dnspython==2.6.1
+requests==2.32.3
+networkx==3.3
+pandas==2.2.2
+pyyaml==6.0.2

@@ -1,0 +1,2 @@
+# Put one seed per line (domains only for MVP)
+vcu.edu
